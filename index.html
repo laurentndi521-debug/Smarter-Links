@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    </head>
+        <body>
+            <!-- Header -->
+            <header class="w-full z-20 fixed top-0 bg-white px-3 lg:px-8 py-2 flex items-center justify-between lg:justify-around">
+                <div class=" flex items-center space-x-2">
+                    <img class="h-8 bg-blue-600 rounded-sm" src="assets/illustrations/Group 1.svg" alt="logo">
+                    <p class="font-bold text-xl">Snaplink</p>   
+                </div>
+                <nav class="hidden lg:inline-block flex justify-center items-center text-center space-x-8 ">
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Platforms</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Domains</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Pricing</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Resources</a>
+                </nav>
+                <div class="flex items-center space-x-2 justify-end">
+                    <p class="bg-black text-white px-6 py-2 rounded-full hover:bg-white hover:border-1 hover:text-black hover:tracking-widest hover:font-bold cursor-pointer duration-300">Sign Up</p>
+                    <img class="lg:hidden h-8" src="assets/images/icons8-menu-50 (1).png" alt="ico-menu">
+                </div>
+
+                <nav class="hidden absolute top-16 left-0 space-y-6 flex flex-col justify-center items-center bg-gray-300/50 w-full" id="mobile-menu">
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Platforms</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Domains</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Pricing</a>
+                    <a class="duration-500 text-lg hover:bg-gray-300 hover:px-2 hover:py-1 hover:rounded-lg hover:scale-110" href="#">Resources</a>
+                </nav>
+            </header>
+
+            <main class="mt-32">
+                <div class="flex flex-col items-center">
+                    <div class="relative flex items-center space-x-2">
+                        <h1 class="text-5xl lg:text-7xl font-bold">SMARTER LINKS,</h1>
+                        <img class="absolute -right-3 bg-blue-500 rounded-full h-6" src="assets/images/icons8-chaîne-65.png" alt="chaine">
+                    </div>
+                    <div class="lg:flex items-center space-x-30">
+                        <div class="relative flex items-center space-x-2">
+                            <h1 class="text-5xl lg:text-7xl font-bold ml-8">GREATER</h1>
+                            <img class="absolute left-60 h-12 px-8 py-2 bg-indigo-500 lg:top-4 lg:left-86 lg:px-12 rounded-full" src="assets/images/icons8-lecture-50.png" alt="play">
+                        </div>
+                        <div class="relative flex items-center space-x-2">
+                            <h1 class="text-5xl lg:text-7xl font-bold ml-24 lg:ml-0">IMPACT.</h1>
+                            <img class="absolute rotate-8 left-66 bg-blue-500 rounded-full h-6" src="assets/images/icons8-globe-50 (1).png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <section class="flex justify-center mb-12">
+                <p class="lg:w-[35%] text-center">Amplify every click with intelligent tracking personalized short links, and AI-driven insights to supercharge your brand's online presence.</p>
+            </section>
+
+            <section class="border-white p-2 mx-6 flex flex-col justify-center space-y-2 shadow-xl rounded-lg lg:mx-70 mb-12">
+                <div class="relative flex items-center">
+                    <input class="px-2 py-3 w-[85vw] border-1 border-gray-500 rounded-lg lg:w-[55vw] lg:py-1" type="text" name="text" id="text" placeholder="Shrink any URL instantly...">
+                    <img class="absolute right-1" src="assets/images/icons8-bloquer-la-chaîne-24.png" alt="shrink">
+                </div>
+                <div class="flex items-center">
+                    <input class="px-2 py-3 w-[85vw] border-1 border-gray-500 rounded-lg lg:w-[55vw] lg:py-1" type="text" name="text" id="text" placeholder="Destination...">
+                </div>
+                <div class="relative flex items-center justify-between">
+                    <p class="text-lg font-bold">SnapLink</p>
+                    <div class="absolute left-25 flex items-center justify-between border-1 rounded-full px-2 py-1 space-x-2">
+                        <p class="text-white bg-black border-1 rounded-full px-2 ">13,6k</p>
+                        <p>Users</p>
+                        <img src="assets/images/icons8-bloquer-la-chaîne-24.png" alt="">
+                    </div>
+                    <img class="rounded-full bg-black h-6" src="assets/images/icons8-droite-50.png" alt="right-arrow">
+                </div>
+            </section>
+
+            <section class="relative">
+                <div class="lg:mx-28 bg-white rounded-b-[29%] grid grid-cols-3 lg:grid lg:grid-cols-6 items-center justify-center gap-x-8  p-8">
+                    <img src="assets/illustrations/slack-2.svg" alt="slack-2">
+                    <img src="assets/illustrations/bitbucket-blue.svg" alt="bitbucket-blue">
+                    <img src="assets/illustrations/hubspot.svg" alt="hubspot">
+                    <img src="assets/illustrations/canvas-1.svg" alt="canvas">
+                    <img src="assets/illustrations/stripe-4.svg" alt="stripe-4">
+                    <img src="assets/illustrations/google.svg" alt="google">
+                    <p class="w-42 h-2 ml-24 bg-black rounded-full lg:hidden"></p>
+                </div>
+                <div class="absolute -z-1 top-36 flex flex-col items-center justify-center bg-indigo-100 py-16 px-2 lg:px-32">
+                    <div class="flex flex-col items-center justify-center">
+                        <p class="font-bold text-4xl text-center lg:w-[70%]">NEXT-GEN TOOLS DESIGNED TO FUEL AMBITIOUS MARKETING TEAMS.</p>
+                        <p class="text-center lg:w-[35%]">Amplify every click with intelligent tracking personalized short links, and AI-driven insights to supercharge your brand's online presence.</p>
+                    </div>
+
+                    <div class="flex flex-col lg:grid lg:grid-cols-1 p-2 gap-2">
+                        <div class="lg:flex items-center gap-2 space-y-2 lg:space-y-0">
+                            <div class="space-y-1 bg-white p-2 rounded-lg">
+                                <p class="font-bold text-lg">Personalized Domain Names.</p>
+                                <p class="mb-12">Create branded links that strengthen your identity boost engagement, and make online interaction more meaningful and unquirely yours.</p>
+                                <div class="relative flex flex-col items-center justify-center mb-24">
+                                    <div class="absolute z-3 flex items-center justify-between w-[80%]">
+                                        <input class="border-1 border-gray-300 w-full p-2 bg-white rounded-full shadow-xl" type="text" placeholder="SnapLink">
+                                        <div class="-ml-50 flex items-center space-x-2 mx-2">
+                                            <img src="assets/images/icons8-bloquer-la-chaîne-24.png" alt="">
+                                            <p class="bg-black text-white rounded-full px-2 py-1">Generate</p>
+                                        </div>
+                                    </div>
+                                    <div class="absolute z-2 top-1 flex items-center justify-between bg-white w-[70%]">
+                                        <input class="border-1 border-gray-300 w-full p-2 bg-white rounded-full shadow-xl" type="text" placeholder="SnapLink">
+                                        <div class="-ml-50 flex items-center space-x-2 mx-2">
+                                            <img src="assets/images/icons8-bloquer-la-chaîne-24.png" alt="">
+                                            <p class="bg-black text-white rounded-full px-2 py-1">Generate</p>
+                                        </div>
+                                    </div>
+                                    <div class="absolute z-1 top-7 flex items-center justify-between bg-white w-[60%]">
+                                        <input class="border-1 border-gray-300 w-full p-2 bg-white rounded-full shadow-xl" type="text" placeholder="SnapLink">
+                                        <div class="-ml-50 flex items-center space-x-2 mx-2">
+                                            <img src="assets/images/icons8-bloquer-la-chaîne-24.png" alt="">
+                                            <p class="bg-black text-white rounded-full px-2 py-1">Generate</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="flex justify-end space-x-2">
+                                    <p>Learn More</p>
+                                    <img class="rounded-full bg-black h-6" src="assets/images/icons8-droite-50.png" alt="right-arrow">
+                                </div>
+                                
+                            </div>
+                            <div class="space-y-1 bg-white p-2 rounded-lg">
+                                <p class="font-bold text-lg">Custom Qr Codes.</p>
+                                <p>Create scannable experiences with personalized QR Codes that drives engagement and boost visibility.</p>
+                                <div class="flex flex-col items-center justify-center space-y-2 shadow-xl p-4 mx-30">
+                                    <img class="w-20" src="assets/images/images.png" alt="QR">
+                                    <div class="flex items-center space-x-2 shadow-xl px-2 rounded-full">
+                                        <img class="h-4" src="assets/images/icons8-copie-50.png" alt="copy">
+                                        <p class="text-[10px]">Copy your Links</p>
+                                    </div>
+                                </div>
+                                <div class="flex justify-end space-x-2">
+                                    <p>Learn More</p>
+                                    <img class="rounded-full bg-black h-6" src="assets/images/icons8-droite-50.png" alt="right-arrow">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lg:flex items-center justify-center gap-2 space-y-2 lg:space-y-0">
+                            <div class="space-y-2 bg-white p-2 rounded-lg">
+                                <p class="font-bold text-lg">Next-Level Link Tools.</p>
+                                <p>Elevate your links with smart targeting, hidden URLs and powerfull accomplishments.</p>
+                            </div>
+                            <div class="space-y-2 bg-white p-2 rounded-lg">
+                                <p class="font-bold text-lg">Work Seamlessly Together.</p>
+                                <p>Empower your teams to share ideas, stay aligned, managed tasks, and build smarter workflows-...</p>
+                            </div>
+                        </div>
+                </div>
+            </div>
+                        
+                        
+                
+            </section>
+
+
+            
+        </body>
+</html>
